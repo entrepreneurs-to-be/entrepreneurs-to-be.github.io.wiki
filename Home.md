@@ -38,6 +38,8 @@ https://www.golem.de/news/wlan-tracking-und-datenschutz-ist-das-tracken-von-nutz
 
 https://www.datenschutz-notizen.de/rechtssicheres-wlan-tracking-und-wenn-ja-wie-5221885/
 
+https://techgdpr.com/blog/wifi-tracking-retail-analytics-gdpr/
+
 # Linkliste:
 
 Podcast + Konferenzvideo zum Thema WLAN-Tracking
